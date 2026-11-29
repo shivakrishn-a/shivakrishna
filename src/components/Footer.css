@@ -1,0 +1,135 @@
+.site-footer {
+  background-color: var(--color-ivory);
+}
+
+.footer-inner {
+  border-top: 1px solid var(--color-border);
+  padding-block: 2rem 0.75rem;
+}
+
+.footer-meta-top,
+.footer-meta-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  color: var(--color-muted-text);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+}
+
+.footer-statement {
+  margin-block: 1rem 1.25rem;
+  font-size: clamp(3.25rem, 6vw, 4.75rem);
+  letter-spacing: -0.035em;
+  line-height: 0.94;
+}
+
+.footer-statement span {
+  color: var(--color-espresso);
+  font-style: italic;
+}
+
+.footer-identity {
+  display: flex;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.footer-wordmark {
+  color: var(--color-charcoal);
+  font-family: var(--font-display);
+  font-size: 3rem;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.footer-icon-link {
+  display: inline-flex;
+  width: 2.75rem;
+  height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 50%;
+  padding: 0;
+  color: var(--color-espresso);
+  background: transparent;
+  cursor: pointer;
+  transition:
+    color 160ms ease,
+    background-color 160ms ease;
+}
+
+.footer-icon-link:hover {
+  color: var(--color-ivory);
+  background-color: var(--color-espresso);
+}
+
+.footer-icon-link svg {
+  width: 1.375rem;
+  height: 1.375rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+.footer-icon-link:not(.footer-back-to-top) svg {
+  stroke: none;
+}
+
+.footer-meta-bottom {
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  letter-spacing: 0;
+}
+
+@media (max-width: 40rem) {
+  .footer-inner {
+    padding-block: 2rem 1.125rem;
+  }
+
+  .footer-meta-top,
+  .footer-meta-bottom {
+    font-size: 0.625rem;
+  }
+
+  .footer-statement {
+    margin-block: 1.5rem 1.75rem;
+    font-size: clamp(3.1rem, 11vw, 4rem);
+  }
+
+  .footer-wordmark {
+    font-size: 2.75rem;
+  }
+
+  .footer-actions {
+    gap: 0.25rem;
+  }
+
+  .footer-meta-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin-top: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-icon-link {
+    transition: none;
+  }
+}
